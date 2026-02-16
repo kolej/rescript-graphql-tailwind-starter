@@ -1,0 +1,34 @@
+{
+  "name": "rabota-frontend",
+  "version": "1.0.0",
+  "description": "Rabota frontend - ReScript + Relay + Tailwind",
+  "scripts": {
+    "res:build": "rescript",
+    "res:clean": "rescript clean",
+    "res:dev": "rescript build -w",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "relay": "rescript-relay-compiler",
+    "relay:watch": "rescript-relay-compiler --watch",
+    "remove-unused-fields": "rescript-relay-cli remove-unused-fields",
+    "format": "rescript-relay-cli format-all-graphql"
+  },
+  "dependencies": {
+    "@glennsl/rescript-fetch": "^0.2.0",
+    "@rescript/react": "^0.14.0",
+    "graphql": "^16.8.1",
+    "graphql-ws": "^6.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-relay": "^20.1.1",
+    "relay-runtime": "^20.1.1",
+    "rescript": "^12.0.0",
+    "rescript-relay": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "vite": "latest"
+  }
+}

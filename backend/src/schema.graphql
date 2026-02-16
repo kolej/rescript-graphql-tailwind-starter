@@ -1,0 +1,29 @@
+type Company {
+  id: ID!
+  name: String!
+}
+
+type Category {
+  id: ID!
+  name: String!
+}
+
+type Offer {
+  id: ID!
+  title: String!
+  company: Company!
+  category: Category!
+}
+
+type Query {
+  offers: [Offer!]
+  offer(id: ID!): Offer
+  companies: [Company!]
+  categories: [Category!]
+}
+
+type Mutation {
+  createOffer(title: String!, companyId: ID!, categoryId: ID!): Offer!
+  updateOffer(id: ID!, title: String, companyId: ID, categoryId: ID): Offer!
+  deleteOffer(id: ID!): Boolean!
+}

@@ -1,0 +1,19 @@
+{
+  "name": "rabota-backend",
+  "version": "1.0.0",
+  "description": "Rabota backend - Apollo Server + PostgreSQL",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^4.0.0",
+    "graphql": "^16.8.1",
+    "pg": "^8.11.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
