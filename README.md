@@ -1,4 +1,4 @@
-# Rabota - EU Job Board
+# EU Job Board
 
 Monorepo with ReScript + Relay frontend, Node.js + Apollo Server backend, and PostgreSQL database. Full CRUD on job offers.
 
